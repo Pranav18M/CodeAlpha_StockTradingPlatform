@@ -255,4 +255,4 @@ Open source — free to use, modify and learn from.
 
 ---
 
-*Made with ☕ Java | CodeAlpha Internship 2025*
+*Made with ☕ Java | CodeAlpha Internship 2026*
