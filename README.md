@@ -1,6 +1,6 @@
 # 📈 Stock Trading Platform
 
-> **CodeAlpha Java Internship — Task 1**
+> **CodeAlpha Java Internship — Task 2**
 > A feature-rich console-based stock trading simulator built in pure Java.
 > Trade NSE India stocks, track your portfolio P&L, and analyze performance — all from your terminal.
 
